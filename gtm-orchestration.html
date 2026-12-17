@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GTM Data Orchestration — Divy</title>
+<meta name="description" content="An Apps Script layer that acts as a single entry point for all account data — staged, enriched, and deduplicated before it’s written to HubSpot. No more manual uploads." />
+<meta property="og:title" content="GTM Data Orchestration — Divy" />
+<meta property="og:description" content="An Apps Script layer that acts as a single entry point for all account data — staged, enriched, and deduplicated before it’s written to HubSpot. No more manual uploads." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" />
+<link rel="stylesheet" href="/assets/index-DQsPJBdA.css">
+</head>
+<body>
+<div id="root"><div>
+<section class="site-page" id="page-tool">
+<header class="nav"><div class="wrap nav__in">
+  <a class="brand" href="../index.html"><span class="mark">D</span>Divy</a>
+  <nav class="nav__links">
+    <a href="../work.html">Work</a>
+    <a href="../tools.html" class="active">Tools</a>
+    <a href="../about.html">About</a>
+  </nav>
+  <div class="nav__sp"></div>
+  <!-- EDIT: put the real résumé link in href (for example assets/resume.pdf) -->
+  <a class="btn btn--ghost btn--sm" href="#">Résumé</a>
+  <a class="btn btn--sm" href="../index.html#contact">Let’s talk</a>
+</div></header>
+<section><div class="wrap">
+  <a class="back" href="../tools.html">← All tools</a>
+  <div class="th"><div class="th__icon"><svg width="30" height="30" viewBox="0 0 20 20" fill="none"><rect x="2" y="4" width="16" height="12" rx="3" stroke="#f5f4ef" stroke-width="1.6"></rect><path d="M6 9h8M6 12h5" stroke="#f5d649" stroke-width="1.6" stroke-linecap="round"></path></svg></div>
+    <div><span class="eyebrow">Internal tool · Automation · Data</span><h1 class="display">GTM Data Orchestration</h1><p class="lead">An Apps Script layer that acts as a single entry point for all account data — staged, enriched, and deduplicated before it’s written to HubSpot. No more manual uploads.</p><div class="taglist"><span class="tag">Apps Script</span><span class="tag">HubSpot</span><span class="tag">Clay</span></div></div>
+  </div>
+  <div class="ph hero-ph"><span class="ph__tag">Diagram — orchestration pipeline</span></div>
+</div></section>
+
+<section class="section"><div class="wrap layout">
+<aside class="aside"><div class="blk"><div class="k">Built for</div><div class="v">Full GTM team</div></div><div class="blk"><div class="k">My role</div><div class="v">Design + build, solo</div></div><div class="blk"><div class="k">Stack</div><div class="v">Apps Script · HubSpot · Clay</div></div><div class="blk"><div class="k">Status</div><div class="status"><span class="dot"></span>Live, in daily use</div></div></aside>
+<div class="body">
+<div class="blk"><h2 class="display">The problem</h2><p>Every team uploaded account lists straight into HubSpot, creating duplicates, inconsistent enrichment, and a pipeline no one trusted. Cleanup was a recurring, manual tax on the whole GTM org.</p></div>
+<div class="blk"><h2 class="display">What it does</h2><ul><li><div><b>One front door for all account data</b> — nothing reaches HubSpot without passing through it.</div></li><li><div><b>Stages, enriches, and deduplicates</b> every record against existing CRM data before write.</div></li><li><div><b>Normalizes to a shared schema</b> so ownership and routing rules apply automatically.</div></li></ul></div>
+<div class="blk"><h2 class="display">How it works</h2><p>Records enter through the Apps Script layer, get enriched via Clay, are checked against existing CRM data for duplicates, normalized, and then written to HubSpot with ownership and routing applied.</p><div class="flow"><div class="node"><div class="ic">Intake</div><div class="nm">Apps Script</div><div class="ds">single entry point</div></div><div class="arrow">→</div><div class="node"><div class="ic">Enrich</div><div class="nm">Clay</div><div class="ds">firmographics</div></div><div class="arrow">→</div><div class="node"><div class="ic">Dedupe</div><div class="nm">Logic</div><div class="ds">match + merge</div></div><div class="arrow">→</div><div class="node"><div class="ic">Write</div><div class="nm">HubSpot</div><div class="ds">clean records</div></div></div></div>
+<div class="blk"><h2 class="display">Results</h2><div class="res"><div class="card"><div class="n"><em>0</em></div><div class="k">Manual CSV uploads</div></div><div class="card"><div class="n"><em>1</em></div><div class="k">Source of truth</div></div><div class="card"><div class="n"><em>Auto</em></div><div class="k">Enrichment + dedupe</div></div></div></div>
+<div class="blk"><h2 class="display">What I’d build next</h2><p>A real-time intake API so partner and product-signal sources can push accounts in without any batch step.</p></div>
+</div>
+</div></section>
+<footer class="footer"><div class="wrap">
+  <div class="cta">
+    <h2 class="display">Cleaning up your CRM intake?</h2>
+    <p class="lead">Happy to walk through the orchestration layer and how it keeps HubSpot clean.</p>
+    <a class="btn btn--blue" href="../index.html#contact">Get in touch</a>
+  </div>
+  <div class="foot__bottom"><span>© 2026 Divy</span><a href="../index.html">← Back home</a></div>
+</div></footer>
+</section>
+</div></div>
+</body>
+</html>

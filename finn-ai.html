@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Finn AI — Divy</title>
+<meta name="description" content="An AE needs to know if Growfin has any customers in California before a call." />
+<meta property="og:title" content="Finn AI — Divy" />
+<meta property="og:description" content="An AE needs to know if Growfin has any customers in California before a call." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" />
+<link rel="stylesheet" href="/assets/index-DQsPJBdA.css">
+</head>
+<body>
+<div id="root"><div>
+<section class="site-page" id="page-tool">
+<header class="nav"><div class="wrap nav__in">
+  <a class="brand" href="../index.html"><span class="mark">D</span>Divy</a>
+  <nav class="nav__links">
+    <a href="../work.html">Work</a>
+    <a href="../tools.html" class="active">Tools</a>
+    <a href="../about.html">About</a>
+  </nav>
+  <div class="nav__sp"></div>
+  <!-- EDIT: put the real résumé link in href (for example assets/resume.pdf) -->
+  <a class="btn btn--ghost btn--sm" href="#">Résumé</a>
+  <a class="btn btn--sm" href="../index.html#contact">Let’s talk</a>
+</div></header>
+<section><div class="wrap">
+  <a class="back" href="../tools.html">← All tools</a>
+  <div class="th"><div class="th__icon"><svg width="30" height="30" viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="16" height="16" rx="5" stroke="#f5f4ef" stroke-width="1.6"></rect><circle cx="10" cy="10" r="3" fill="#f5d649"></circle></svg></div>
+    <div><span class="eyebrow">Internal tool · AI agent · Sales enablement</span><h1 class="display">Finn AI</h1><p class="lead">An AE needs to know if Growfin has any customers in California before a call.</p><p class="lead">Another rep gets asked live why Growfin beats HighRadius.</p><p class="lead">Someone else needs a list of every account running NetSuite, sorted by state, for a territory push.</p><p class="lead">None of these people called RevOps. None of them pinged another AE. They opened Slack and asked Finn.</p><p class="lead">Finn doesn't take a day off, doesn't miss a message, and doesn't care if it's 11 PM on a Tuesday. It sits in one Slack channel, answers whatever gets thrown at it - an account list, a competitive answer, a drafted and ready to send email.</p><div class="taglist"><span class="tag">Python</span><span class="tag">Slack API</span><span class="tag">LLM / RAG</span><span class="tag">Salesforce</span></div></div>
+  </div>
+  <div class="hero-ph"><img src="/assets/finn-slack.gif" alt="Finn answering a question in Slack" /></div>
+</div></section>
+
+<section class="section"><div class="wrap layout">
+<aside class="aside"><div class="blk"><div class="k">Built for</div><div class="v">GTM team</div></div><div class="blk"><div class="k">My role</div><div class="v">Discovery + Design + Build</div></div><div class="blk"><div class="k">Stack</div><div class="v">Claude API · Slack Webhook· Vector DB, Growfin Sales Enablement Docs</div></div><div class="blk"><div class="k">Status</div><div class="status"><span class="dot"></span>Live, in daily use</div></div></aside>
+<div class="body">
+<div class="blk"><h2 class="display">The problem</h2><p>Growfin's GTM team had two gaps that looked unrelated but weren't. The first was a knowledge gap. Product and competitive information lived in scattered Google drive nobody opened mid-call. When a rep needed an answer fast - how do we handle an integration objection, what do we say when a prospect brings up a competitor - the honest path was pinging Product Marketing and waiting. PMM became a bottleneck for something that should've taken seconds, and it hit sales and post-sales the same way. The second was a data-access gap. Any question that touched actual customer records - who's on this ERP, which accounts are in this industry, which ones are PE-owned — meant someone searching Hubspot. Most of the team didn't know the right fields or filters to pull that themselves. So the question either went unanswered or got queued as a one-off ask for RevOps. Two gaps, two different skill sets to close them. Growfin needed a hire who could do both.</p></div><div class="blk"><h2 class="display">What Finn actually does?</h2><ul>
+<li><div><b>Finn reads every incoming question first and decides what kind of work this is</b> - querying up data, drafting email or researching a prospect. Then it decides, where should it look for data.
+<ul class="bullet-sub"><li>Looking up in Sales enablement docs</li><li>Querying HubSpot</li><li>Both — if the question has multiple parts — “who's on NetSuite, and what industry are they in” — a splitter breaks it down into sub-questions and works them in parallel.</li></ul></div></li>
+<li><div><b>From there, the work routes to whichever lane fits.</b>
+<ul class="bullet-sub"><li>Product and competitive questions pull from Growfin's internal knowledge base.</li><li>Account and CRM questions go straight to HubSpot — Finn queries live data through Claude connected via HubSpot's MCP integration, so an answer about who's running Acumatica comes from the CRM at the moment it's asked, not from a stale doc.</li><li>Drafting requests - a follow-up email, a piece of enablement copy - get generated directly, grounded in the same knowledge base so the language stays on-brand.</li></ul></div></li>
+</ul></div><div class="blk"><h2 class="display">How it works</h2><p>Reps post a natural language question in the #finn-ai Slack channel. The system retrieves relevant chunks from Growfin's internal knowledge base via a RAG pipeline, generates a response using Claude, and returns it with a confidence tag — so reps know how much to trust the answer.</p><div class="flow"><div class="node"><div class="ic">Input</div><div class="nm">Slack</div><div class="ds">#finn-ai channel</div></div><div class="arrow">→</div><div class="node"><div class="ic">Route</div><div class="nm">Bot / API</div><div class="ds">Python service</div></div><div class="arrow">→</div><div class="node"><div class="ic">Ground</div><div class="nm">RAG layer</div><div class="ds">Growfin docs</div></div><div class="arrow">→</div><div class="node"><div class="ic">Answer</div><div class="nm">Claude</div><div class="ds">+ confidence tag</div></div></div></div><div class="blk"><h2 class="display">Business Impact</h2><div class="res"><div class="card"><div class="n"><em>5</em></div><div class="k">Teams using it daily (AE, Pre Sales, Implementation BDR, CS)</div></div><div class="card"><div class="n"><em>0</em></div><div class="k">Dependency on PMM for in-call queries</div></div><div class="card"><div class="n"><em>H/M/L</em></div><div class="k">Confidence scoring on every answer</div></div></div></div><div class="blk"><h2 class="display">What it replaces</h2><p>Think about what this replaces. Every account list Finn pulls is one RevOps didn't have to build from scratch. Every draft email is one an AE didn't have to write cold. Every competitive answer is one PMM didn't have to write. 100+ one-off HubSpot requests per month now get self-served through Finn instead of landing in Ops' queue — that's not a productivity nicety, that's a hire's worth of recurring work absorbed.</p><p>The segmentation questions specifically are worth calling out on their own — “who's on NetSuite in Nebraska,” “who's PE-owned by Thoma Bravo” — these are account-based targeting questions. The kind that used to sit for a day or two waiting on a report and now get answered the moment someone thinks to ask. That's a same-day prospecting and targeting capability that didn't exist before, not just faster answers to existing questions.</p></div><div class="blk"><h2 class="display">Adoption</h2><p>This was probably the hardest part. Getting everyone to believe Finn can reliably answer queries.</p><p>Questions per week climbed from 5-6 to over 50 over six weeks. Of that most recent week, 30% were unique questions, not repeats — this is a growing workload, not five people asking the same thing on loop.</p><p>In a typical week, Finn's queue breaks down to roughly 40% product and competitive questions, 35% technical questions on integrations and product specs, and 25% enablement content and drafting requests.</p><p>And the requests don't come from one team. What started with AE, BDR, and CS is now fielding questions from sales leadership and other cross-functional folks — the way any team pulls in a colleague once they know that colleague is reliable for a given kind of ask.</p></div><div class="blk"><h2 class="display">Reflection</h2><p>The real test of whether something is doing a job, not just answering questions, is whether people start giving it harder work without being asked to. Nobody told sales leadership to start asking Finn for PE-ownership breakdowns. Nobody told an AE to trust it with a draft going into a prospect's inbox. That happened because the work held up the first few times, and trust compounds from there — the same way it does with any new hire who's actually good at the job.</p><p>What I’d build next: Can Finn create sales enablement content? Imagine a pricing deck tailored for each account for their use case.</p></div>
+</div>
+</div></section>
+<footer class="footer"><div class="wrap">
+  <div class="cta">
+    <h2 class="display">Working on something similar?</h2>
+    <p class="lead">Always happy to compare notes on RAG pipelines and GTM tooling.</p>
+    <a class="btn btn--blue" href="../index.html#contact">Get in touch</a>
+  </div>
+  <div class="foot__bottom"><span>© 2026 Divy</span><a href="../index.html">← Back home</a></div>
+</div></footer>
+</section>
+</div></div>
+</body>
+</html>

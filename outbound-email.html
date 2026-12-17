@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Outbound Email Infrastructure — Divy</title>
+<meta name="description" content="A cold outbound stack built from scratch — 27 inboxes across 30 domains, with n8n automating HubSpot sequence distribution and zero deliverability degradation." />
+<meta property="og:title" content="Outbound Email Infrastructure — Divy" />
+<meta property="og:description" content="A cold outbound stack built from scratch — 27 inboxes across 30 domains, with n8n automating HubSpot sequence distribution and zero deliverability degradation." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" />
+<link rel="stylesheet" href="/assets/index-DQsPJBdA.css">
+</head>
+<body>
+<div id="root"><div>
+<section class="site-page" id="page-tool">
+<header class="nav"><div class="wrap nav__in">
+  <a class="brand" href="../index.html"><span class="mark">D</span>Divy</a>
+  <nav class="nav__links">
+    <a href="../work.html">Work</a>
+    <a href="../tools.html" class="active">Tools</a>
+    <a href="../about.html">About</a>
+  </nav>
+  <div class="nav__sp"></div>
+  <!-- EDIT: put the real résumé link in href (for example assets/resume.pdf) -->
+  <a class="btn btn--ghost btn--sm" href="#">Résumé</a>
+  <a class="btn btn--sm" href="../index.html#contact">Let’s talk</a>
+</div></header>
+<section><div class="wrap">
+  <a class="back" href="../tools.html">← All tools</a>
+  <div class="th"><div class="th__icon"><svg width="30" height="30" viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="16" height="16" rx="5" stroke="#f5f4ef" stroke-width="1.6"></rect><circle cx="10" cy="10" r="3" fill="#f5d649"></circle></svg></div>
+    <div><span class="eyebrow">Internal tool · Infrastructure · Outbound</span><h1 class="display">Outbound Email Infrastructure</h1><p class="lead">A cold outbound stack built from scratch — 27 inboxes across 30 domains, with n8n automating HubSpot sequence distribution and zero deliverability degradation.</p><div class="taglist"><span class="tag">Mailforge</span><span class="tag">Smartlead</span><span class="tag">n8n</span><span class="tag">HubSpot</span></div></div>
+  </div>
+  <div class="ph hero-ph"><span class="ph__tag">Diagram — inbox &amp; domain topology</span></div>
+</div></section>
+
+<section class="section"><div class="wrap layout">
+<aside class="aside"><div class="blk"><div class="k">Built for</div><div class="v">Outbound sales motion</div></div><div class="blk"><div class="k">My role</div><div class="v">Design + build, solo</div></div><div class="blk"><div class="k">Stack</div><div class="v">Mailforge · Smartlead · n8n · HubSpot</div></div><div class="blk"><div class="k">Status</div><div class="status"><span class="dot"></span>Live, sending daily</div></div></aside>
+<div class="body">
+<div class="blk"><h2 class="display">The problem</h2><p>Outbound was bottlenecked by sending capacity and constant deliverability scares. Everything funneled through a handful of inboxes on the primary domain — one spam flag away from torching the company’s email reputation.</p></div>
+<div class="blk"><h2 class="display">What it does</h2><ul><li><div><b>Spreads send volume across 27 inboxes on 30 dedicated domains</b> so the primary domain is never at risk.</div></li><li><div><b>Automates sequence distribution</b> — n8n routes HubSpot contacts into Smartlead campaigns with the right inbox rotation.</div></li><li><div><b>Protects deliverability</b> with warmup, throttling, and per-domain health monitoring baked in.</div></li></ul></div>
+<div class="blk"><h2 class="display">How it works</h2><p>Contacts enter from HubSpot, n8n distributes them across campaigns and inboxes, Smartlead handles rotation and warmup, and replies sync back to HubSpot — all without manual list management.</p><div class="flow"><div class="node"><div class="ic">Source</div><div class="nm">HubSpot</div><div class="ds">contacts + sequences</div></div><div class="arrow">→</div><div class="node"><div class="ic">Route</div><div class="nm">n8n</div><div class="ds">distribution logic</div></div><div class="arrow">→</div><div class="node"><div class="ic">Send</div><div class="nm">Smartlead</div><div class="ds">27 inboxes</div></div><div class="arrow">→</div><div class="node"><div class="ic">Sync</div><div class="nm">HubSpot</div><div class="ds">replies + status</div></div></div></div>
+<div class="blk"><h2 class="display">Results</h2><div class="res"><div class="card"><div class="n"><em>27</em></div><div class="k">Inboxes across 30 domains</div></div><div class="card"><div class="n"><em>0</em></div><div class="k">Deliverability degradation</div></div><div class="card"><div class="n"><em>100%</em></div><div class="k">Automated sequence distribution</div></div></div></div>
+<div class="blk"><h2 class="display">What I’d build next</h2><p>Automated domain health alerts that pause sending the moment a reputation dip is detected, plus self-healing inbox rotation.</p></div>
+</div>
+</div></section>
+<footer class="footer"><div class="wrap">
+  <div class="cta">
+    <h2 class="display">Scaling cold outbound?</h2>
+    <p class="lead">Happy to share the inbox topology and the n8n flows that keep deliverability clean.</p>
+    <a class="btn btn--blue" href="../index.html#contact">Get in touch</a>
+  </div>
+  <div class="foot__bottom"><span>© 2026 Divy</span><a href="../index.html">← Back home</a></div>
+</div></footer>
+</section>
+</div></div>
+</body>
+</html>
