@@ -13,8 +13,8 @@ Plain HTML files. No build step, no frameworks. Edit a file, save it on GitHub, 
 | `work.html` | List of case studies |
 | `tools.html` | List of internal tools |
 | `about.html` | About, experience timeline, skills |
-| `work/*.html` | One page per case study |
-| `tools/*.html` | One page per tool |
+| `deal-risk.html`, `ivar.html`, `revenue-infrastructure.html`, `gtm-gold-mine.html` | One page per case study |
+| `finn-ai.html`, `outbound-email.html`, `competitive-intel.html`, `gtm-orchestration.html` | One page per tool |
 | `404.html` | Page shown for broken links |
 | `assets/` | Stylesheet and images |
 
@@ -24,4 +24,4 @@ Open the page, click the pencil icon, change the words between the tags, and com
 
 ## Adding a case study
 
-Copy an existing file in `work/`, rename it, change the text, then add a card for it in `work.html` and `index.html`.
+Copy an existing case study file (for example `ivar.html`), rename it, change the text, then add a card for it in `work.html` and `index.html`.
